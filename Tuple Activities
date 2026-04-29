@@ -1,0 +1,33 @@
+# Access Element
+colors = ("red", "green", "blue")
+
+print(colors[0])   # first item
+print(colors[-1])  # last item
+
+# Slicing
+colors = ("red", "green", "blue")
+
+print(colors[0])   # first item
+print(colors[-1])  # last item
+
+# Tuple Methods
+nums = (1, 2, 2, 3, 2)
+
+print(nums.count(2))  # count of 2 → 3
+print(nums.index(3))  # index of 3 → 3
+
+# Tuple Packing and Unpackin
+point = (5, 10)
+
+x, y = point
+
+print("x =", x)
+print("y =", y)
+
+# Combine Tuples
+t1 = (1, 2)
+t2 = (3, 4)
+
+result = (t1 + t2) * 2
+
+print(result)  # (1, 2, 3, 4, 1, 2, 3, 4)
